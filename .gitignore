@@ -1,0 +1,11 @@
+# Files the script creates when it runs
+summary_stats.csv
+frequency_distribution.csv
+new_dataset3.csv
+gaussian_clustering.joblib
+classifier_performance.png
+
+# Python
+__pycache__/
+*.pyc
+.venv/
